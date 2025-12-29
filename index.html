@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Devika V — Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#00B894',
+            accent: '#0984E3',
+            softBg: '#ECF7F5',
+            textDark: '#2D3436'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    body {
+      font-family: Inter, system-ui, Arial;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #00B894, #0984E3);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+    }
+  </style>
+</head>
+
+<body class="bg-softBg text-textDark">
+
+  <!-- NAV -->
+  <header class="fixed w-full z-40 bg-white/80 backdrop-blur border-b">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-accent text-white font-bold flex items-center justify-center">
+          DV</div>
+        <div class="hidden sm:block">
+          <p class="font-semibold">Devika V</p>
+
+        </div>
+      </div>
+      <div class="hidden md:flex gap-6">
+        <a href="#about" class="hover:text-primary">About</a>
+        <a href="#skills" class="hover:text-primary">Skills</a>
+        <a href="#projects" class="hover:text-primary">Projects</a>
+        <a href="#contact" class="bg-gradient-to-r from-primary to-accent text-white px-4 py-2 rounded-lg">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="min-h-screen flex items-center pt-28">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+      <div data-aos="fade-right">
+        <h1 class="text-4xl sm:text-5xl font-extrabold">Hi, I’m <span class="gradient-text">Devika V</span></h1>
+        <h2 class="mt-4 text-gray-600 text-2xl">I am a <span id="role" class="font-semibold text-primary"></span></h2>
+        <p class="mt-4">Web Developer crafting responsive and user-friendly websites with clean code and modern design.
+        </p>
+      </div>
+
+      <div data-aos="fade-left" class="flex justify-center">
+        <img src="./img/pic.jpg" class="w-[280px] h-[360px] object-cover rounded-2xl shadow-xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 text-black bg-white/80">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-6">About</h2>
+
+      <p class="max-w-3xl leading-relaxed mb-12">
+        I am a BCA graduate and recently completed a MERN Full Stack Development course.
+        I am an aspiring Web Developer passionate about building modern, responsive websites
+        and continuously enhancing my technical skills.
+      </p>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Web Developer -->
+        <a href="./img/Devika.V_Web Developer_Resume.pdf" download
+          class="group rounded-2xl p-[1px] bg-gradient-to-r from-primary to-accent">
+          <div class="h-full rounded-2xl bg-[#020617] p-6 text-center transition group-hover:-translate-y-1">
+            <i class="fas fa-code text-3xl text-primary mb-4"></i>
+            <h3 class="font-semibold text-white">Web Developer</h3>
+            <p class="text-xs text-slate-400 mt-1">Download Resume</p>
+          </div>
+        </a>
+
+        <!-- Frontend Developer -->
+        <a href="./img/Devika.V_Web Developer_Resume.pdf" download
+          class="group rounded-2xl p-[1px] bg-gradient-to-r from-primary to-accent">
+          <div class="h-full rounded-2xl bg-[#020617] p-6 text-center transition group-hover:-translate-y-1">
+            <i class="fab fa-react text-3xl text-sky-400 mb-4"></i>
+            <h3 class="font-semibold text-white">Frontend Developer</h3>
+            <p class="text-xs text-slate-400 mt-1">Download Resume</p>
+          </div>
+        </a>
+
+        <!-- MERN Stack Developer -->
+        <a href="./img/Devika.V_MERN Stack Developer_Resume.pdf" download
+          class="group rounded-2xl p-[1px] bg-gradient-to-r from-primary to-accent">
+          <div class="h-full rounded-2xl bg-[#020617] p-6 text-center transition group-hover:-translate-y-1">
+            <i class="fas fa-database text-3xl text-accent mb-4"></i>
+            <h3 class="font-semibold text-white">MERN Stack Developer</h3>
+            <p class="text-xs text-slate-400 mt-1">Download Resume</p>
+          </div>
+        </a>
+
+        <!-- Angular Developer -->
+        <a href="./img/Devika.V_Web Developer_Resume.pdf" download
+          class="group rounded-2xl p-[1px] bg-gradient-to-r from-primary to-accent">
+          <div class="h-full rounded-2xl bg-[#020617] p-6 text-center transition group-hover:-translate-y-1">
+            <i class="fab fa-angular text-3xl text-red-400 mb-4"></i>
+            <h3 class="font-semibold text-white">Angular Developer</h3>
+            <p class="text-xs text-slate-400 mt-1">Download Resume</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-bold mb-8">Skills</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6">
+        <div class="glass p-6 rounded-xl text-center hover:border-primary hover:shadow-lg transition cursor-pointer"><i
+            class="fab fa-html5 text-3xl text-primary"></i>
+          <p class="mt-2 font-medium">HTML5</p>
+        </div>
+        <div class="glass p-6 rounded-xl text-center hover:border-primary hover:shadow-lg transition cursor-pointer"><i
+            class="fab fa-css3-alt text-3xl text-accent"></i>
+          <p class="mt-2 font-medium">Tailwind CSS</p>
+        </div>
+        <div class="glass p-6 rounded-xl text-center hover:border-primary hover:shadow-lg transition cursor-pointer"><i
+            class="fab fa-js text-3xl text-yellow-500"></i>
+          <p class="mt-2 font-medium">JavaScript</p>
+        </div>
+        <div class="glass p-6 rounded-xl text-center hover:border-primary hover:shadow-lg transition cursor-pointer"><i
+            class="fab fa-react text-3xl text-sky-500"></i>
+          <p class="mt-2 font-medium">React</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-2xl font-bold mb-10">Projects</h2>
+
+    <div class="grid sm:grid-cols-2 gap-8">
+
+      <!-- Project Card 1 -->
+      <div
+        class="relative group rounded-2xl overflow-hidden cursor-pointer shadow-lg">
+
+        <!-- Project Image -->
+        <img src="https://images.pexels.com/photos/14936128/pexels-photo-14936128.jpeg"
+          class="w-full h-64 object-cover transition duration-500 group-hover:scale-110" />
+
+        <!-- Hover Overlay -->
+        <div
+          class="absolute inset-0 bg-black/60 backdrop-blur-sm opacity-0 
+                 group-hover:opacity-100 transition duration-500 
+                 flex flex-col justify-center items-center text-white px-4 text-center">
+
+          <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+
+          <p class="text-sm mb-4">
+            HTML • Tailwind CSS • JavaScript
+          </p>
+
+          <div class="flex gap-4">
+            <a href="https://your-live-demo-link.com" target="_blank"
+              class="bg-primary px-4 py-2 rounded-md text-sm hover:bg-emerald-600">
+              Live Demo
+            </a>
+
+            <a href="https://github.com/your-github-link" target="_blank"
+              class="border border-white px-4 py-2 rounded-md text-sm hover:bg-white hover:text-black">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div
+        class="relative group rounded-2xl overflow-hidden cursor-pointer shadow-lg">
+
+        <img src="https://freedesignfile.com/upload/2018/06/journey-concept-travel-vector.jpg"
+          class="w-full h-64 object-cover transition duration-500 group-hover:scale-110" />
+
+        <div
+          class="absolute inset-0 bg-black/60 backdrop-blur-sm opacity-0 
+                 group-hover:opacity-100 transition duration-500 
+                 flex flex-col justify-center items-center text-white px-4 text-center">
+
+          <h3 class="text-xl font-semibold mb-2">Travel Website</h3>
+
+          <p class="text-sm mb-4">
+            HTML • Tailwind CSS • JavaScript
+          </p>
+
+          <div class="flex gap-4">
+            <a href="https://wandergotravel.netlify.app/" target="_blank"
+              class="bg-primary px-4 py-2 rounded-md text-sm hover:bg-emerald-600">
+              Live Demo
+            </a>
+
+            <a href="https://github.com/DevikaV2022/" target="_blank"
+              class="border border-white px-4 py-2 rounded-md text-sm hover:bg-white hover:text-black">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-gradient-to-b from-slate-50 to-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div data-aos="fade-right">
+          <h2 class="text-2xl font-bold">Get in touch</h2>
+          <p class="mt-4 text-slate-600">I’m open to front-end roles, internships and freelance.</p>
+          <div class="mt-6 space-y-3">
+            <div class="p-4 rounded-lg glass">
+              <p class="text-sm text-slate-500">Email</p>
+              <p class="font-medium">devika15524@gmail.com</p>
+            </div>
+            <div class="p-4 rounded-lg glass">
+              <p class="text-sm text-slate-500">GitHub</p>
+              <p class="font-medium">https://github.com/DevikaV2022</p>
+            </div>
+            <div class="p-4 rounded-lg glass">
+              <p class="text-sm text-slate-500">LinkedIn</p>
+              <p class="font-medium">www.linkedin.com/in/devika-v-a3511b335</p>
+            </div>
+
+          </div>
+        </div>
+        <form data-aos="fade-left" class="p-6 rounded-xl glass">
+          <div class="grid grid-cols-1 gap-4">
+            <input required placeholder="Your name" class="px-4 py-3 rounded-md border" />
+            <input required placeholder="Email" class="px-4 py-3 rounded-md border" />
+            <textarea required rows="4" placeholder="Message" class="px-4 py-3 rounded-md border"></textarea>
+            <button class="mt-2 bg-gradient-to-r from-primary to-accent text-white px-4 py-2 rounded-md">Send
+              message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gradient-to-r from-primary to-accent text-white py-8">
+    <div class="max-w-6xl mx-auto px-6 text-center text-sm">© <span id="year"></span> Devika V</div>
+  </footer>
+
+  <script>
+    AOS.init({ once: true });
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const roles = ['Web Developer', 'UI Developer', 'Frontend Developer', 'MERN Stack Developer', 'Angular Developer'];
+    let index = 0; const roleEl = document.getElementById('role');
+    function changeRole() { roleEl.textContent = roles[index]; index = (index + 1) % roles.length; }
+    changeRole(); setInterval(changeRole, 5000);
+  </script>
+
+</body>
+
+</html>
